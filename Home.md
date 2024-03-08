@@ -1,5 +1,7 @@
 Welcome to the projectTechSybrenLoos wiki!
 
+Week 1: 
+Deze week heb ik geholpen met het bedenken van een leuk concept voor de website. Dit was de brainstorm:
 Concepten voor website:
 1. Boeken
 
@@ -13,4 +15,5 @@ Concepten voor website:
 Manieren van filteren: 
 1. Zoekbalk
 2. Filters
-3. 
+
+We hebben er uiteindelijk voor gekozen om een app/website te maken die zoekt naar musea en kunst in de buurt.
