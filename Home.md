@@ -1,7 +1,8 @@
 Welcome to the projectTechSybrenLoos wiki!
 
 Week 1: 
-Deze week heb ik geholpen met het bedenken van een leuk concept voor de website. Dit was de brainstorm:
+In week een begonnen we met een aantal opdrachten over basis javascript. Dit was erg handig om weer even in te komen in javascript.
+Hiernaast hebben we een leuk concept voor de website. Dit was de brainstorm:
 Concepten voor website:
 1. Boeken
 
@@ -17,3 +18,6 @@ Manieren van filteren:
 2. Filters
 
 We hebben er uiteindelijk voor gekozen om een app/website te maken die zoekt naar musea en kunst in de buurt.
+
+Week 2:
+In week 
